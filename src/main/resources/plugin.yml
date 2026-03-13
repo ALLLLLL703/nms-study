@@ -1,0 +1,16 @@
+name: nms-study
+main: xyz.al.nmsstudy.NmsStudyPlugin
+version: 1.21.11
+api-version: '1.21'
+commands:
+  al_ping:
+    description: get the ping 
+    usage: /al_ping
+  al_nms_title:
+  al_nms_speed: 
+    description: using to change your speed
+    usage: /al_nms_speed <multipler>
+  al_glow:
+  al_fakeplayer: 
+    description: using to generate a fakeplayer
+    usage: /al_fakeplayer
